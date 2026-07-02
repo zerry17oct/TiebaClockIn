@@ -1,0 +1,39 @@
+:root {
+  --bg-1: #f3efe6;
+  --bg-2: #d8e6ef;
+  --text: #1d2731;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Space Grotesk", "Noto Sans SC", "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 8% 12%, rgba(20, 83, 45, 0.16), transparent 30%),
+    radial-gradient(circle at 88% 8%, rgba(15, 118, 110, 0.16), transparent 32%),
+    linear-gradient(160deg, var(--bg-1), var(--bg-2));
+}
+
+.page {
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  padding: 64px 0 80px;
+}
+
+@media (max-width: 820px) {
+  .page {
+    width: min(980px, 94vw);
+    padding-top: calc(22px + env(safe-area-inset-top));
+    padding-bottom: calc(28px + env(safe-area-inset-bottom));
+  }
+}
